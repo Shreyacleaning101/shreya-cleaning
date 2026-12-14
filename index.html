@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shreya Cleaning Services | Home & Commercial Cleaning Mumbai</title>
-<meta name="description" content="Book professional home deep cleaning, kitchen, bathroom, sofa, mattress, bungalow, office and industrial cleaning in Mumbai.">
+<title>Shreya Cleaning Services | Professional Cleaning in Mumbai</title>
+<meta name="description" content="Book professional home, bungalow, office, commercial and industrial cleaning services in Mumbai with Shreya Cleaning Services.">
 <meta name="theme-color" content="#087a50">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,15 +13,16 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root{
---green:#087a50;
---dark:#103b2b;
---light:#eff8f3;
---text:#47574e;
---muted:#718078;
---border:#e0ebe5;
---white:#fff;
---shadow:0 12px 35px rgba(16,59,43,.08);
+:root {
+  --green:#087a50;
+  --green-dark:#075638;
+  --dark:#103b2b;
+  --light:#eff8f3;
+  --text:#47574e;
+  --muted:#718078;
+  --border:#e0ebe5;
+  --white:#fff;
+  --shadow:0 12px 35px rgba(16,59,43,.08);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -30,46 +31,51 @@ a{text-decoration:none;color:inherit}
 button,input,textarea,select{font:inherit}
 button{cursor:pointer}
 .container{width:min(1160px,92%);margin:auto}
-section{padding:70px 0}
+section{padding:75px 0}
 h1,h2,h3,h4{font-family:'Manrope',sans-serif;color:var(--dark);line-height:1.25}
 h2{font-size:clamp(28px,4vw,42px);margin-bottom:13px}
 p{color:var(--text)}
 .eyebrow{display:inline-block;background:#dff3e8;color:var(--green);padding:7px 14px;border-radius:30px;font-size:12px;font-weight:800;margin-bottom:16px}
-.section-heading{text-align:center;max-width:730px;margin:0 auto 38px}
+.section-heading{text-align:center;max-width:740px;margin:0 auto 38px}
 .section-heading p{color:var(--muted)}
-.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 21px;border-radius:35px;font-size:14px;font-weight:800;border:1px solid transparent;transition:.2s}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 22px;border-radius:35px;font-size:14px;font-weight:800;border:1px solid transparent;transition:.2s}
 .btn-primary{background:var(--green);color:white}
-.btn-primary:hover{background:var(--dark);transform:translateY(-2px)}
+.btn-primary:hover{background:var(--green-dark);transform:translateY(-2px)}
 .btn-outline{background:white;border-color:var(--border);color:var(--dark)}
 .btn-white{background:white;color:var(--green)}
 header{position:sticky;top:0;z-index:1000;background:#fffffffa;backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
 .nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}
 .logo{display:flex;align-items:center;gap:10px}
-.logo-mark{height:44px;width:44px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center;font-size:24px;font-weight:800}
+.logo-mark{height:45px;width:45px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-size:24px;font-weight:800}
 .logo strong{display:block;color:var(--dark);font-size:17px}
 .logo small{display:block;color:var(--green);font-size:10px;font-weight:800;letter-spacing:1.4px}
-nav{display:flex;align-items:center;gap:17px}
+nav{display:flex;align-items:center;gap:18px}
 nav a{font-size:13px;font-weight:700}
 nav a:hover{color:var(--green)}
-.nav-btn{background:var(--green);color:white;padding:10px 16px;border-radius:25px}
+.nav-btn{background:var(--green);color:white;padding:10px 17px;border-radius:25px}
 .menu-btn{display:none;border:0;background:var(--light);border-radius:10px;padding:8px 12px;font-size:22px;color:var(--dark)}
 
+/* HERO */
 .hero{background:linear-gradient(120deg,#eff9f3,#fff 75%);padding:75px 0}
-.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.hero h1{font-size:clamp(38px,5vw,60px);letter-spacing:-2px;margin-bottom:20px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,5vw,62px);letter-spacing:-2px;margin-bottom:20px}
 .hero h1 span{color:var(--green)}
-.hero-description{font-size:17px;color:#64746b;margin-bottom:24px}
+.hero-description{font-size:17px;color:#64746b;margin-bottom:25px;max-width:550px}
 .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.hero-image{width:100%;height:420px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+.hero-image{width:100%;height:430px;object-fit:cover;object-position:center;border-radius:25px;box-shadow:var(--shadow)}
 .hero-points{display:flex;flex-wrap:wrap;gap:17px;margin-top:24px;font-size:12px;font-weight:800}
 .hero-points b{color:var(--green)}
+.trust-strip{padding:20px 0;background:white;border-bottom:1px solid var(--border)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center}
+.trust-item strong{display:block;color:var(--dark);font-size:15px}
+.trust-item span{font-size:12px;color:var(--muted)}
 
+/* SERVICE CARDS */
 .audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .audience-card{padding:30px;border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow)}
 .audience-card .icon{font-size:35px}
 .audience-card h3{margin:12px 0}
 .audience-card p{color:var(--muted);margin-bottom:20px}
-
 .services{background:#f6faf8}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .service-card{background:white;border:1px solid var(--border);border-radius:18px;overflow:hidden;transition:.2s}
@@ -77,42 +83,70 @@ nav a:hover{color:var(--green)}
 .service-card img{width:100%;height:190px;object-fit:cover}
 .service-content{padding:20px}
 .service-content h3{font-size:18px;margin-bottom:8px}
-.service-content p{font-size:13px;color:var(--muted);min-height:52px}
-.service-price{display:block;color:var(--green);font-weight:800;font-size:17px;margin:12px 0}
-.service-link{border:0;background:none;color:var(--green);font-weight:800;font-size:13px}
+.service-content p{font-size:13px;color:var(--muted);min-height:55px}
+.service-link{display:inline-block;margin-top:13px;border:0;background:none;color:var(--green);font-weight:800;font-size:13px}
 
-.pricing{background:white}
-.price-grid,.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.price-card{padding:25px;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow)}
-.price-card h3{font-size:21px}
-.price-card>p{font-size:12px;color:var(--muted);margin:7px 0 12px}
-.price-table{width:100%;border-collapse:collapse}
-.price-table td{padding:11px 4px;border-bottom:1px solid var(--border);font-size:14px}
-.price-table td:last-child{text-align:right;color:var(--green);font-size:16px;font-weight:800}
-.scope-grid{margin-top:23px}
-.scope-card{padding:24px;background:var(--light);border-radius:18px}
-.scope-card h3{margin-bottom:15px}
-.scope-card.exclusions{background:#fff7f3}
-.scope-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.scope-list li{font-size:13px;padding-left:20px;position:relative}
-.scope-list li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
-.exclusions .scope-list li:before{content:"–";color:#b65b3c}
-.addon-box{margin-top:23px;border:1px solid var(--border);border-radius:18px;padding:23px}
-.addon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}
-.addon-item{padding:14px;background:#f6faf8;border-radius:12px;font-size:13px}
-.addon-item strong{display:block;color:var(--green);font-size:16px}
-.price-note{font-size:12px;color:var(--muted);margin-top:13px}
-.price-cta{text-align:center;margin-top:25px}
-
+/* CORPORATE */
 .corporate{background:var(--dark)}
 .corporate h2,.corporate h3{color:white}
 .corporate .section-heading p{color:#c5d9cd}
 .corporate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.corporate-item{padding:20px;border:1px solid #ffffff25;background:#ffffff0c;border-radius:15px}
+.corporate-item{padding:21px;border:1px solid #ffffff25;background:#ffffff0c;border-radius:15px}
 .corporate-item span{font-size:25px}
 .corporate-item h3{font-size:16px;margin:9px 0}
 .corporate-item p{font-size:13px;color:#c5d9cd}
 
+/* BOOKING */
+.enquiry-section{background:#eff8f3}
+.enquiry-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:25px}
+.tab-btn{padding:12px 20px;background:white;border:1px solid var(--border);border-radius:30px;color:var(--dark);font-weight:800}
+.tab-btn.active{background:var(--green);color:white;border-color:var(--green)}
+.form-panel{display:none;max-width:920px;margin:auto;background:white;padding:32px;border-radius:22px;box-shadow:var(--shadow)}
+.form-panel.active{display:block}
+.form-panel h3{font-size:24px;margin-bottom:5px}
+.form-intro{font-size:13px;color:var(--muted);margin-bottom:23px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:800;color:var(--dark)}
+.field input,.field textarea,.field select{width:100%;padding:12px 13px;border:1px solid #dce8e1;border-radius:10px;outline:none;background:white;color:var(--dark);font-size:14px}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green);box-shadow:0 0 0 3px #087a5015}
+.field textarea{min-height:85px;resize:vertical}
+.form-submit{grid-column:1/-1;width:100%;border:0;margin-top:8px}
+.form-note{font-size:12px;color:var(--muted);margin-top:13px}
+.optional-tag{font-size:11px;color:var(--muted);font-weight:500}
+.addon-selector{border:1px solid var(--border);border-radius:14px;padding:17px}
+.addon-selector h4{font-size:16px;margin-bottom:12px}
+.addon-row{padding:12px 0;border-top:1px solid var(--border)}
+.addon-top{display:flex;align-items:center;gap:10px}
+.addon-top input{accent-color:var(--green);width:17px;height:17px}
+.addon-top label{flex:1;font-size:13px;font-weight:700;color:var(--dark)}
+.addon-top strong{font-size:13px;color:var(--green);white-space:nowrap}
+.addon-quantity{display:none;margin:10px 0 0 27px}
+.addon-row.selected .addon-quantity{display:block}
+.addon-quantity input{max-width:130px;padding:9px;border:1px solid var(--border);border-radius:8px}
+.price-preview{grid-column:1/-1;padding:20px;background:#eaf7ef;border:1px solid #ccebd8;border-radius:14px}
+.price-preview h4{font-size:17px;margin-bottom:10px}
+.bill-row{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0}
+.bill-row span:last-child{font-weight:800;text-align:right}
+.bill-row.total{border-top:1px solid #cce4d4;margin-top:8px;padding-top:13px;font-weight:900;color:var(--green);font-size:18px}
+.quantity-box{display:grid;grid-template-columns:1fr 130px;gap:12px;align-items:center}
+.quantity-box label{font-size:13px;font-weight:700;color:var(--dark)}
+.quantity-box input{width:100%;padding:10px;border:1px solid var(--border);border-radius:9px}
+
+/* INCLUDED / EXCLUDED */
+.scope-section{background:white}
+.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.scope-card{padding:27px;background:var(--light);border-radius:18px}
+.scope-card h3{margin-bottom:16px;font-size:21px}
+.scope-card.exclusions{background:#fff7f3}
+.scope-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.scope-list li{font-size:13px;padding-left:22px;position:relative}
+.scope-list li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.exclusions .scope-list li:before{content:"–";color:#b65b3c}
+.scope-note{text-align:center;font-size:12px;color:var(--muted);margin-top:18px}
+
+/* WHY US / PROCESS */
 .why-grid,.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .why-card,.process-card{padding:22px;background:var(--light);border-radius:16px}
 .why-card span{font-size:26px}
@@ -122,47 +156,11 @@ nav a:hover{color:var(--green)}
 .process-card{text-align:center;background:white;border:1px solid var(--border)}
 .process-number{width:40px;height:40px;border-radius:50%;background:#dff3e8;color:var(--green);font-weight:800;display:grid;place-items:center;margin:auto}
 
-.enquiry-section{background:#eff8f3}
-.enquiry-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:25px}
-.tab-btn{padding:12px 20px;background:white;border:1px solid var(--border);border-radius:30px;color:var(--dark);font-weight:800}
-.tab-btn.active{background:var(--green);color:white;border-color:var(--green)}
-.form-panel{display:none;max-width:900px;margin:auto;background:white;padding:30px;border-radius:20px;box-shadow:var(--shadow)}
-.form-panel.active{display:block}
-.form-panel h3{font-size:23px;margin-bottom:5px}
-.form-intro{font-size:13px;color:var(--muted);margin-bottom:22px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.field{display:flex;flex-direction:column;gap:6px}
-.field.full{grid-column:1/-1}
-.field label{font-size:13px;font-weight:800;color:var(--dark)}
-.field input,.field textarea,.field select{width:100%;padding:12px 13px;border:1px solid #dce8e1;border-radius:10px;outline:none;background:white;color:var(--dark);font-size:14px}
-.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green);box-shadow:0 0 0 3px #087a5015}
-.field textarea{min-height:85px;resize:vertical}
-.field input[type=number]{max-width:100%}
-.form-submit{grid-column:1/-1;width:100%;border:0;margin-top:8px}
-.form-note{font-size:12px;color:var(--muted);margin-top:13px}
-.optional-tag{font-size:11px;color:var(--muted);font-weight:500}
-.price-preview{grid-column:1/-1;padding:19px;background:#eaf7ef;border:1px solid #ccebd8;border-radius:14px}
-.price-preview h4{font-size:16px;margin-bottom:10px}
-.bill-row{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:5px 0}
-.bill-row.total{border-top:1px solid #cce4d4;margin-top:8px;padding-top:12px;font-weight:900;color:var(--green);font-size:17px}
-.bill-row span:last-child{font-weight:800;text-align:right}
-.quantity-box{display:grid;grid-template-columns:1fr 130px;gap:12px;align-items:center}
-.quantity-box label{font-size:13px;font-weight:700;color:var(--dark)}
-.quantity-box input{width:100%;padding:10px;border:1px solid var(--border);border-radius:9px}
-.addon-selector{border:1px solid var(--border);border-radius:13px;padding:15px}
-.addon-selector h4{font-size:15px;margin-bottom:12px}
-.addon-row{padding:12px 0;border-top:1px solid var(--border)}
-.addon-top{display:flex;align-items:center;gap:9px}
-.addon-top input{accent-color:var(--green);width:17px;height:17px}
-.addon-top label{flex:1;font-size:13px;font-weight:700}
-.addon-top strong{font-size:13px;color:var(--green);white-space:nowrap}
-.addon-quantity{display:none;margin:10px 0 0 27px}
-.addon-row.selected .addon-quantity{display:block}
-.addon-quantity input{max-width:130px;padding:9px;border:1px solid var(--border);border-radius:8px}
-.cta{padding:60px 0;background:linear-gradient(120deg,#075638,#098b58);text-align:center;color:white}
+/* CTA / FAQ / CONTACT */
+.cta{padding:65px 0;background:linear-gradient(120deg,#075638,#098b58);text-align:center;color:white}
 .cta h2{color:white}
 .cta p{color:#e0f0e7;max-width:650px;margin:12px auto 22px}
-.faq-list{max-width:800px;margin:auto}
+.faq-list{max-width:820px;margin:auto}
 .faq-item{background:white;border:1px solid var(--border);border-radius:12px;margin-bottom:11px}
 .faq-item summary{padding:17px 19px;font-size:14px;font-weight:800;color:var(--dark);cursor:pointer}
 .faq-item p{padding:0 19px 17px;color:var(--muted);font-size:14px}
@@ -181,26 +179,30 @@ footer p,footer a{font-size:13px;color:#c1d1c8}
 .mobile-bar{display:none}
 
 @media(max-width:950px){
-nav{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:white;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--border)}
-nav.open{display:flex}.menu-btn{display:block}
-.hero-grid{grid-template-columns:1fr}.hero-image{height:340px}
-.service-grid{grid-template-columns:repeat(2,1fr)}
-.why-grid,.process-grid{grid-template-columns:repeat(2,1fr)}
+  nav{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:white;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--border)}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-image{height:360px}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid,.process-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:650px){
-section{padding:52px 0}
-.hero{padding:45px 0}.hero h1{letter-spacing:-1px}.hero-image{height:250px}
-.audience-grid,.service-grid,.price-grid,.scope-grid,.corporate-grid,.contact-grid,.footer-grid,.form-grid{grid-template-columns:1fr}
-.scope-list{grid-template-columns:1fr}
-.addon-grid{grid-template-columns:repeat(2,1fr)}
-.why-grid,.process-grid{grid-template-columns:repeat(2,1fr)}
-.form-panel{padding:22px 16px}
-.field.full,.form-submit,.price-preview{grid-column:auto}
-.quantity-box{grid-template-columns:1fr 110px}
-.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:1350;background:white;padding:9px;gap:9px;box-shadow:0 -4px 20px #00000015}
-.mobile-bar .btn{flex:1;padding:11px 6px;font-size:12px}
-.float-wa{bottom:72px;right:14px}
-footer{padding-bottom:90px}
+  section{padding:52px 0}
+  .hero{padding:45px 0}
+  .hero h1{letter-spacing:-1px}
+  .hero-image{height:260px}
+  .audience-grid,.service-grid,.scope-grid,.corporate-grid,.contact-grid,.footer-grid,.form-grid{grid-template-columns:1fr}
+  .scope-list{grid-template-columns:1fr}
+  .why-grid,.process-grid{grid-template-columns:repeat(2,1fr)}
+  .form-panel{padding:23px 16px}
+  .field.full,.form-submit,.price-preview{grid-column:auto}
+  .quantity-box{grid-template-columns:1fr 110px}
+  .trust-grid{grid-template-columns:1fr}
+  .mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:1350;background:white;padding:9px;gap:9px;box-shadow:0 -4px 20px #00000015}
+  .mobile-bar .btn{flex:1;padding:11px 6px;font-size:12px}
+  .float-wa{bottom:72px;right:14px}
+  footer{padding-bottom:90px}
 }
 </style>
 </head>
@@ -208,924 +210,939 @@ footer{padding-bottom:90px}
 <body>
 
 <header>
-<div class="container nav">
-<a href="#home" class="logo">
-<div class="logo-mark">S</div>
-<div><strong>SHREYA CLEANING</strong><small>PROFESSIONAL SERVICES</small></div>
-</a>
-<nav id="navLinks">
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#home-prices">Prices</a>
-<a href="#corporate">Corporate</a>
-<a href="#booking">Book Now</a>
-<a href="#faq">FAQs</a>
-<a href="#contact">Contact</a>
-<a class="nav-btn" href="tel:+919321879581">Call Now</a>
-</nav>
-<button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-</div>
+  <div class="container nav">
+    <a href="#home" class="logo">
+      <div class="logo-mark">S</div>
+      <div><strong>SHREYA CLEANING</strong><small>PROFESSIONAL SERVICES</small></div>
+    </a>
+
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#corporate">Corporate</a>
+      <a href="#booking">Book Now</a>
+      <a href="#faq">FAQs</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-btn" href="tel:+919321879581">Call Now</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
 </header>
 
 <main>
 
+<!-- HERO -->
 <section class="hero" id="home">
-<div class="container hero-grid">
-<div>
-<div class="eyebrow">✦ PROFESSIONAL CLEANING SERVICES · MUMBAI</div>
-<h1>A Cleaner Space.<br><span>A Better Living.</span></h1>
-<p class="hero-description">Professional home, bungalow and commercial cleaning solutions. From complete apartment deep cleaning to large office spaces, we help make every space cleaner, fresher and more comfortable.</p>
-<div class="hero-buttons">
-<a href="#booking" class="btn btn-primary">Book a Cleaning Service →</a>
-<a href="https://wa.me/918657550058" class="btn btn-outline" target="_blank">WhatsApp Us</a>
-</div>
-<div class="hero-points">
-<span><b>✓</b> Residential Cleaning</span>
-<span><b>✓</b> Commercial Cleaning</span>
-<span><b>✓</b> Professional Team</span>
-</div>
-</div>
-<img class="hero-image" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85" alt="Professional cleaning services">
-</div>
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">✦ PROFESSIONAL CLEANING SERVICES · MUMBAI</div>
+      <h1>A Cleaner Space.<br><span>A Better Living.</span></h1>
+      <p class="hero-description">Professional home, bungalow and commercial cleaning solutions. From complete apartment deep cleaning to large office spaces, we help make every space cleaner, fresher and more comfortable.</p>
+      <div class="hero-buttons">
+        <a href="#booking" class="btn btn-primary">Book a Cleaning Service →</a>
+        <a href="https://wa.me/918657550058" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+      <div class="hero-points">
+        <span><b>✓</b> Residential Cleaning</span>
+        <span><b>✓</b> Commercial Cleaning</span>
+        <span><b>✓</b> Professional Team</span>
+      </div>
+    </div>
+
+    <!-- Upload hero-cleaner.png to the same folder as index.html -->
+    <img class="hero-image" src="hero-cleaner.png" alt="Professional male cleaner cleaning a modern home">
+  </div>
 </section>
 
+<div class="trust-strip">
+  <div class="container trust-grid">
+    <div class="trust-item"><strong>Professional Cleaning Team</strong><span>Trained staff and proper equipment</span></div>
+    <div class="trust-item"><strong>Home & Business Cleaning</strong><span>Residential, corporate and industrial</span></div>
+    <div class="trust-item"><strong>Mumbai Service Area</strong><span>Convenient booking and scheduling</span></div>
+  </div>
+</div>
+
+<!-- AUDIENCE -->
 <section>
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">OUR SERVICES</div>
-<h2>Cleaning Solutions for Every Space</h2>
-<p>Choose the cleaning solution that suits your home or workplace.</p>
-</div>
-<div class="audience-grid">
-<div class="audience-card">
-<div class="icon">🏠</div><h3>Residential Cleaning</h3>
-<p>Apartment deep cleaning, kitchen, bathroom, sofa, mattress and bungalow cleaning.</p>
-<a href="#services" class="btn btn-primary">Explore Home Services →</a>
-</div>
-<div class="audience-card">
-<div class="icon">🏢</div><h3>Commercial & Corporate Cleaning</h3>
-<p>Professional cleaning for offices, industrial facilities, hotels, hospitals, clinics, salons and restaurants.</p>
-<a href="#corporate" class="btn btn-primary">Explore Business Services →</a>
-</div>
-</div>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">OUR SERVICES</div>
+      <h2>Cleaning Solutions for Every Space</h2>
+      <p>Choose the cleaning solution that suits your home or workplace.</p>
+    </div>
+
+    <div class="audience-grid">
+      <div class="audience-card">
+        <div class="icon">🏠</div>
+        <h3>Residential Cleaning</h3>
+        <p>Apartment deep cleaning, kitchen, bathroom, sofa, mattress and bungalow cleaning.</p>
+        <a href="#booking" class="btn btn-primary" onclick="showEnquiry('homeFormPanel')">Book Home Cleaning →</a>
+      </div>
+
+      <div class="audience-card">
+        <div class="icon">🏢</div>
+        <h3>Commercial & Corporate Cleaning</h3>
+        <p>Professional cleaning for offices, industrial facilities, hotels, hospitals, clinics, salons and restaurants.</p>
+        <a href="#booking" class="btn btn-primary" onclick="showEnquiry('commercialForm')">Request Business Quotation →</a>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- RESIDENTIAL SERVICES -->
 <section class="services" id="services">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">RESIDENTIAL CLEANING</div>
-<h2>Our Home Cleaning Services</h2>
-<p>See the price before you enquire. Select a service to calculate your estimate.</p>
-</div>
-<div class="service-grid">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">RESIDENTIAL CLEANING</div>
+      <h2>Our Home Cleaning Services</h2>
+      <p>Select a service to start your booking. Your price will be calculated in the booking form.</p>
+    </div>
 
-<article class="service-card">
-<img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Full home cleaning">
-<div class="service-content">
-<h3>Full Home Deep Cleaning</h3>
-<p>Complete apartment cleaning for furnished and unfurnished homes, including rooms, kitchen, bathrooms and accessible areas.</p>
-<span class="service-price">Starting from ₹3,600</span>
-<button class="service-link" onclick="selectService('Full Home Deep Cleaning')">View Prices & Book →</button>
-</div></article>
+    <div class="service-grid">
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Full home cleaning">
+        <div class="service-content">
+          <h3>Full Home Deep Cleaning</h3>
+          <p>Complete apartment cleaning for furnished and unfurnished homes, including rooms, kitchen, bathrooms and accessible areas.</p>
+          <button class="service-link" onclick="selectService('Full Home Deep Cleaning')">Select Service →</button>
+        </div>
+      </article>
 
-<article class="service-card">
-<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Kitchen deep cleaning">
-<div class="service-content">
-<h3>Kitchen Deep Cleaning</h3>
-<p>Deep cleaning of kitchen platforms, tiles, slabs, sink, stove and accessible appliance exteriors.</p>
-<span class="service-price">₹2,499 per kitchen</span>
-<button class="service-link" onclick="selectService('Kitchen Deep Cleaning')">Book Kitchen Cleaning →</button>
-</div></article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Kitchen deep cleaning">
+        <div class="service-content">
+          <h3>Kitchen Deep Cleaning</h3>
+          <p>Detailed cleaning of kitchen platforms, tiles, slabs, sink, stove and accessible appliance exteriors.</p>
+          <button class="service-link" onclick="selectService('Kitchen Deep Cleaning')">Select Service →</button>
+        </div>
+      </article>
 
-<article class="service-card">
-<img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80" alt="Bathroom deep cleaning">
-<div class="service-content">
-<h3>Bathroom Deep Cleaning</h3>
-<p>Detailed cleaning of bathroom floors, tiles, toilet seats, washbasins, taps and fixtures.</p>
-<span class="service-price">₹1,999 for 2 bathrooms</span>
-<button class="service-link" onclick="selectService('Bathroom Deep Cleaning')">Book Bathroom Cleaning →</button>
-</div></article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80" alt="Bathroom deep cleaning">
+        <div class="service-content">
+          <h3>Bathroom Deep Cleaning</h3>
+          <p>Detailed cleaning of bathroom floors, tiles, toilet seats, washbasins, taps and fixtures.</p>
+          <button class="service-link" onclick="selectService('Bathroom Deep Cleaning')">Select Service →</button>
+        </div>
+      </article>
 
-<article class="service-card">
-<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80" alt="Sofa shampoo cleaning">
-<div class="service-content">
-<h3>Sofa Wet Shampoo Cleaning</h3>
-<p>Professional wet shampoo cleaning. Select your sofa seating capacity to see the total price.</p>
-<span class="service-price">₹250 per seat</span>
-<button class="service-link" onclick="selectService('Sofa Deep Cleaning')">Calculate Sofa Price →</button>
-</div></article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80" alt="Sofa shampoo cleaning">
+        <div class="service-content">
+          <h3>Sofa Wet Shampoo Cleaning</h3>
+          <p>Professional sofa wet shampoo cleaning. Your estimate is calculated according to the number of seats.</p>
+          <button class="service-link" onclick="selectService('Sofa Deep Cleaning')">Select Service →</button>
+        </div>
+      </article>
 
-<article class="service-card">
-<img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=800&q=80" alt="Mattress cleaning">
-<div class="service-content">
-<h3>Mattress Shampoo Cleaning</h3>
-<p>Professional mattress shampoo cleaning. Price is calculated according to the number of beds.</p>
-<span class="service-price">₹499 per bed</span>
-<button class="service-link" onclick="selectService('Mattress Cleaning')">Calculate Mattress Price →</button>
-</div></article>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=800&q=80" alt="Mattress cleaning">
+        <div class="service-content">
+          <h3>Mattress Shampoo Cleaning</h3>
+          <p>Professional mattress shampoo cleaning. Select the number of beds in the booking form.</p>
+          <button class="service-link" onclick="selectService('Mattress Cleaning')">Select Service →</button>
+        </div>
+      </article>
 
-<article class="service-card">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Move in move out cleaning">
-<div class="service-content">
-<h3>Move-in / Move-out Cleaning</h3>
-<p>Detailed cleaning before moving into a new property or handing over your existing home.</p>
-<span class="service-price">Based on apartment size</span>
-<button class="service-link" onclick="selectService('Full Home Deep Cleaning')">Enquire Now →</button>
-</div></article>
-
-</div>
-</div>
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Move in move out cleaning">
+        <div class="service-content">
+          <h3>Move-in / Move-out Cleaning</h3>
+          <p>Detailed cleaning before moving into a new property or handing over your existing home.</p>
+          <button class="service-link" onclick="selectService('Move-in / Move-out Cleaning')">Select Service →</button>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
 
-<section class="pricing" id="home-prices">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">TRANSPARENT PRICING</div>
-<h2>Home Deep Cleaning Packages</h2>
-<p>Choose furnished or unfurnished apartment pricing. Add extra services according to your requirements.</p>
-</div>
-
-<div class="price-grid">
-<div class="price-card">
-<h3>Unfurnished Apartments</h3>
-<p>For empty or unfurnished homes</p>
-<table class="price-table">
-<tr><td>1 BHK</td><td>₹3,600</td></tr>
-<tr><td>2 BHK</td><td>₹4,500</td></tr>
-<tr><td>3 BHK</td><td>₹5,500</td></tr>
-<tr><td>4 BHK</td><td>₹6,500</td></tr>
-<tr><td>5 BHK</td><td>₹7,300</td></tr>
-</table>
-</div>
-<div class="price-card">
-<h3>Furnished Apartments</h3>
-<p>For furnished and occupied homes</p>
-<table class="price-table">
-<tr><td>1 BHK</td><td>₹3,999</td></tr>
-<tr><td>2 BHK</td><td>₹5,999</td></tr>
-<tr><td>3 BHK</td><td>₹6,499</td></tr>
-<tr><td>4 BHK</td><td>₹7,499</td></tr>
-<tr><td>5 BHK</td><td>₹8,499</td></tr>
-</table>
-</div>
-</div>
-
-<p class="price-note">Apartment prices cover the standard cleaning scope below. Optional add-ons are charged separately.</p>
-
-<div class="scope-grid">
-<div class="scope-card">
-<h3>✓ What's Included</h3>
-<ul class="scope-list">
-<li>Room floor scrubbing</li>
-<li>Ceiling and fan dusting</li>
-<li>Cabinet exterior cleaning</li>
-<li>Kitchen tiles and slabs</li>
-<li>Kitchen sink and under-sink area</li>
-<li>Stove and kitchen appliance exteriors</li>
-<li>Bathroom floor scrubbing</li>
-<li>Toilet seat and fixtures</li>
-<li>Washbasin and fixtures</li>
-<li>Balcony cleaning</li>
-<li>Doors and accessible windows</li>
-<li>Mirrors and switchboards</li>
-</ul>
-</div>
-<div class="scope-card exclusions">
-<h3>– What's Excluded</h3>
-<ul class="scope-list">
-<li>Removal of paint stains</li>
-<li>Removal of glue and stickers</li>
-<li>Terrace cleaning</li>
-<li>Hard-to-reach areas</li>
-<li>Exterior glass on upper floors without balcony access</li>
-</ul>
-<p class="price-note">Additional work outside the listed scope can be discussed and quoted separately.</p>
-</div>
-</div>
-
-<div class="addon-box">
-<h3>Optional Add-On Services</h3>
-<div class="addon-grid">
-<div class="addon-item">Kitchen interiors with trolley<strong>₹499</strong></div>
-<div class="addon-item">Chimney cleaning<strong>₹399</strong></div>
-<div class="addon-item">Refrigerator cleaning<strong>₹499</strong></div>
-<div class="addon-item">Microwave cleaning<strong>₹199</strong></div>
-<div class="addon-item">Mattress shampooing<strong>₹499 per bed</strong></div>
-<div class="addon-item">Sofa wet shampooing<strong>₹250 per seat</strong></div>
-<div class="addon-item">Wall cleaning – wet wipe & dry cleaning<strong>₹700 per room</strong></div>
-</div>
-<p class="price-note">Wall cleaning and sofa/mattress cleaning are optional add-on services. Select the required quantities in the booking form.</p>
-<div class="price-cta"><a href="#booking" class="btn btn-primary">Calculate Your Price & Book →</a></div>
-</div>
-</div>
-</section>
-
+<!-- CORPORATE -->
 <section class="corporate" id="corporate">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">CORPORATE & COMMERCIAL</div>
-<h2>Professional Business Cleaning Solutions</h2>
-<p>Customised cleaning quotations for offices, commercial spaces and industrial facilities. No fixed prices are displayed for these services.</p>
-</div>
-<div class="corporate-grid">
-<div class="corporate-item"><span>🪑</span><h3>Workstation Cleaning</h3><p>Desks, workstations and office surfaces.</p></div>
-<div class="corporate-item"><span>🧹</span><h3>Floor Deep Cleaning</h3><p>Professional commercial floor scrubbing.</p></div>
-<div class="corporate-item"><span>🪑</span><h3>Chair & Sofa Shampooing</h3><p>Office seating and upholstered furniture.</p></div>
-<div class="corporate-item"><span>🚻</span><h3>Washroom Cleaning</h3><p>Washrooms, tiles, fittings and fixtures.</p></div>
-<div class="corporate-item"><span>🍽️</span><h3>Pantry Cleaning</h3><p>Pantry platforms, sinks and cabinets.</p></div>
-<div class="corporate-item"><span>🏢</span><h3>Office Deep Cleaning</h3><p>Cabins, windows, doors and common areas.</p></div>
-<div class="corporate-item"><span>🏭</span><h3>Industrial Cleaning</h3><p>Factories, warehouses and industrial premises.</p></div>
-<div class="corporate-item"><span>🏨</span><h3>Hotels & Restaurants</h3><p>Hotels, restaurants, cafés and hospitality.</p></div>
-<div class="corporate-item"><span>🏥</span><h3>Healthcare & Personal Care</h3><p>Hospitals, clinics, salons and spas.</p></div>
-</div>
-<div style="text-align:center;margin-top:28px">
-<button class="btn btn-white" onclick="showEnquiry('commercialForm')">Request Commercial Quotation →</button>
-</div>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">BUSINESS & FACILITY CLEANING</div>
+      <h2>Commercial, Corporate & Industrial Cleaning</h2>
+      <p>Reliable cleaning solutions for workplaces, commercial properties and industrial facilities. Contact us for a customised quotation.</p>
+    </div>
+
+    <div class="corporate-grid">
+      <div class="corporate-item"><span>🏢</span><h3>Office & Corporate</h3><p>Workstations, cabins, meeting rooms, reception areas and common spaces.</p></div>
+      <div class="corporate-item"><span>🏭</span><h3>Industrial & Factory</h3><p>Industrial premises, production areas, floors and facility cleaning.</p></div>
+      <div class="corporate-item"><span>🏨</span><h3>Hotels & Hospitality</h3><p>Hotel rooms, lobbies, restaurants and guest areas.</p></div>
+      <div class="corporate-item"><span>🏥</span><h3>Hospitals & Clinics</h3><p>Cleaning support for clinics, hospitals and healthcare premises.</p></div>
+      <div class="corporate-item"><span>💇</span><h3>Salons & Spas</h3><p>Cleaning for salons, spas, beauty studios and customer areas.</p></div>
+      <div class="corporate-item"><span>🛍️</span><h3>Retail & Restaurants</h3><p>Retail stores, cafés, restaurants, schools and other commercial spaces.</p></div>
+    </div>
+
+    <div style="text-align:center;margin-top:28px">
+      <a href="#booking" class="btn btn-white" onclick="showEnquiry('commercialForm')">Request a Commercial Quotation →</a>
+    </div>
+  </div>
 </section>
 
-<section>
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">WHY CHOOSE US</div>
-<h2>Cleaning You Can Count On</h2>
-<p>Convenient service, transparent pricing and attention to detail.</p>
-</div>
-<div class="why-grid">
-<div class="why-card"><span>🧽</span><h3>Detailed Cleaning</h3><p>Attention to important areas and accessible surfaces.</p></div>
-<div class="why-card"><span>👷</span><h3>Professional Team</h3><p>Cleaning support for homes and businesses.</p></div>
-<div class="why-card"><span>💰</span><h3>Clear Pricing</h3><p>See apartment and standalone service prices before enquiring.</p></div>
-<div class="why-card"><span>📅</span><h3>Easy Booking</h3><p>Share your requirements and preferred date online.</p></div>
-</div>
-</div>
-</section>
-
-<section class="process">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">SIMPLE BOOKING</div>
-<h2>How It Works</h2>
-</div>
-<div class="process-grid">
-<div class="process-card"><div class="process-number">01</div><h3>Select Service</h3><p>Choose your cleaning service.</p></div>
-<div class="process-card"><div class="process-number">02</div><h3>Calculate Price</h3><p>Select size and optional add-ons.</p></div>
-<div class="process-card"><div class="process-number">03</div><h3>Send Enquiry</h3><p>Send your details through WhatsApp.</p></div>
-<div class="process-card"><div class="process-number">04</div><h3>Confirm Booking</h3><p>Our team confirms availability and details.</p></div>
-</div>
-</div>
-</section>
-
+<!-- BOOKING -->
 <section class="enquiry-section" id="booking">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">QUICK ONLINE ENQUIRY</div>
-<h2>Book Your Cleaning Service</h2>
-<p>Select a service, enter the quantity and see your estimated price before sending your enquiry.</p>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">BOOK YOUR SERVICE</div>
+      <h2>Let's Get Your Space Clean</h2>
+      <p>Select your service, enter your requirements and see your estimated price before sending your enquiry.</p>
+    </div>
 
-<div class="enquiry-tabs">
-<button class="tab-btn active" type="button" onclick="showTab('residentialForm',this)">🏠 Home Cleaning</button>
-<button class="tab-btn" type="button" onclick="showTab('commercialForm',this)">🏢 Commercial</button>
-<button class="tab-btn" type="button" onclick="showTab('bungalowForm',this)">🏡 Bungalow</button>
-</div>
+    <div class="enquiry-tabs">
+      <button class="tab-btn active" type="button" onclick="showTab('homeFormPanel',this)">Apartment / Home</button>
+      <button class="tab-btn" type="button" onclick="showTab('bungalowForm',this)">Bungalow</button>
+      <button class="tab-btn" type="button" onclick="showTab('commercialForm',this)">Commercial / Industrial</button>
+    </div>
 
-<!-- RESIDENTIAL FORM -->
-<div class="form-panel active" id="residentialForm">
-<h3>Home Cleaning Price Calculator</h3>
-<p class="form-intro">Select your service to see the applicable price and calculate your total.</p>
+    <!-- HOME BOOKING FORM -->
+    <div class="form-panel active" id="homeFormPanel">
+      <h3>Home Cleaning Booking</h3>
+      <p class="form-intro">Choose your cleaning service. The price breakdown will update automatically as you make your selections.</p>
 
-<form id="homeForm">
-<div class="form-grid">
+      <form id="homeForm">
+        <div class="form-grid">
 
-<div class="field full">
-<label>1. Select Cleaning Service *</label>
-<select id="homeService" required>
-<option value="">Choose a service</option>
-<option>Full Home Deep Cleaning</option>
-<option>Kitchen Deep Cleaning</option>
-<option>Bathroom Deep Cleaning</option>
-<option>Sofa Deep Cleaning</option>
-<option>Mattress Cleaning</option>
-<option>Move-in / Move-out Cleaning</option>
-</select>
-</div>
+          <div class="field full">
+            <label for="homeService">Select Cleaning Service *</label>
+            <select id="homeService" required>
+              <option value="">Choose a service</option>
+              <option>Full Home Deep Cleaning</option>
+              <option>Move-in / Move-out Cleaning</option>
+              <option>Kitchen Deep Cleaning</option>
+              <option>Bathroom Deep Cleaning</option>
+              <option>Sofa Deep Cleaning</option>
+              <option>Mattress Cleaning</option>
+            </select>
+          </div>
 
-<div class="field" id="homeSizeField" style="display:none">
-<label>2. Apartment Size *</label>
-<select id="homeSize">
-<option value="">Select BHK</option>
-<option>1 BHK</option>
-<option>2 BHK</option>
-<option>3 BHK</option>
-<option>4 BHK</option>
-<option>5 BHK</option>
-</select>
-</div>
+          <div class="field" id="homeSizeField" style="display:none">
+            <label for="homeSize">Apartment Size *</label>
+            <select id="homeSize">
+              <option value="">Select BHK</option>
+              <option>1 BHK</option>
+              <option>2 BHK</option>
+              <option>3 BHK</option>
+              <option>4 BHK</option>
+              <option>5 BHK</option>
+            </select>
+          </div>
 
-<div class="field" id="conditionField" style="display:none">
-<label>Property Condition *</label>
-<select id="homeCondition">
-<option value="Furnished">Furnished</option>
-<option value="Unfurnished / Empty">Unfurnished / Empty</option>
-</select>
-</div>
+          <div class="field" id="conditionField" style="display:none">
+            <label for="homeCondition">Apartment Condition *</label>
+            <select id="homeCondition">
+              <option>Furnished</option>
+              <option>Unfurnished / Empty</option>
+            </select>
+          </div>
 
-<div class="field full" id="standaloneQuantity" style="display:none">
-<label id="standaloneQuantityLabel">Quantity</label>
-<input type="number" id="standaloneQty" min="1" max="100" value="1">
-<small class="price-note" id="standaloneHint"></small>
-</div>
+          <div class="field full" id="standaloneQuantity" style="display:none">
+            <div class="quantity-box">
+              <label id="standaloneQuantityLabel" for="standaloneQty">Quantity</label>
+              <input type="number" id="standaloneQty" min="1" value="1">
+            </div>
+            <small class="form-note" id="standaloneHint"></small>
+          </div>
 
-<div class="field full" id="addonsField" style="display:none">
-<div class="addon-selector">
-<h4>3. Customise Your Cleaning Package (Optional)</h4>
-<p class="price-note" style="margin:0 0 10px">Tick the services you want. Select the quantity to calculate the extra cost.</p>
+          <!-- ADD-ONS: PRICE IS SHOWN HERE, INSIDE THE BOOKING FORM -->
+          <div class="field full" id="addonsField" style="display:none">
+            <div class="addon-selector">
+              <h4>Optional Add-On Services</h4>
 
-<div class="addon-row" id="row-kitchen">
-<div class="addon-top">
-<input type="checkbox" id="addonKitchen">
-<label for="addonKitchen">Kitchen interiors with trolley</label>
-<strong>₹499</strong>
-</div>
-<div class="addon-quantity">
-<input type="number" id="qtyKitchen" min="1" max="20" value="1" aria-label="Number of kitchens">
-</div>
-</div>
+              <div class="addon-row" id="row-Kitchen">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonKitchen">
+                  <label for="addonKitchen">Kitchen interiors with trolley</label>
+                  <strong>₹499</strong>
+                </div>
+                <div class="addon-quantity"><label>Quantity: <input type="number" id="qtyKitchen" min="1" value="1"></label></div>
+              </div>
 
-<div class="addon-row" id="row-chimney">
-<div class="addon-top">
-<input type="checkbox" id="addonChimney">
-<label for="addonChimney">Chimney cleaning</label>
-<strong>₹399</strong>
-</div>
-<div class="addon-quantity">
-<input type="number" id="qtyChimney" min="1" max="20" value="1" aria-label="Number of chimneys">
-</div>
-</div>
+              <div class="addon-row" id="row-Chimney">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonChimney">
+                  <label for="addonChimney">Chimney cleaning</label>
+                  <strong>₹399</strong>
+                </div>
+                <div class="addon-quantity"><label>Quantity: <input type="number" id="qtyChimney" min="1" value="1"></label></div>
+              </div>
 
-<div class="addon-row" id="row-fridge">
-<div class="addon-top">
-<input type="checkbox" id="addonFridge">
-<label for="addonFridge">Refrigerator cleaning</label>
-<strong>₹499</strong>
-</div>
-<div class="addon-quantity">
-<input type="number" id="qtyFridge" min="1" max="20" value="1" aria-label="Number of refrigerators">
-</div>
-</div>
+              <div class="addon-row" id="row-Fridge">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonFridge">
+                  <label for="addonFridge">Refrigerator cleaning</label>
+                  <strong>₹499</strong>
+                </div>
+                <div class="addon-quantity"><label>Quantity: <input type="number" id="qtyFridge" min="1" value="1"></label></div>
+              </div>
 
-<div class="addon-row" id="row-microwave">
-<div class="addon-top">
-<input type="checkbox" id="addonMicrowave">
-<label for="addonMicrowave">Microwave cleaning</label>
-<strong>₹199</strong>
-</div>
-<div class="addon-quantity">
-<input type="number" id="qtyMicrowave" min="1" max="20" value="1" aria-label="Number of microwaves">
-</div>
-</div>
+              <div class="addon-row" id="row-Microwave">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonMicrowave">
+                  <label for="addonMicrowave">Microwave cleaning</label>
+                  <strong>₹199</strong>
+                </div>
+                <div class="addon-quantity"><label>Quantity: <input type="number" id="qtyMicrowave" min="1" value="1"></label></div>
+              </div>
 
-<div class="addon-row" id="row-sofa">
-<div class="addon-top">
-<input type="checkbox" id="addonSofa">
-<label for="addonSofa">Sofa wet shampoo cleaning</label>
-<strong>₹250 / seat</strong>
-</div>
-<div class="addon-quantity">
-<label for="qtySofa" style="font-size:12px">How many sofa seats do you have?</label>
-<input type="number" id="qtySofa" min="1" max="100" value="1" aria-label="Number of sofa seats">
-</div>
-</div>
+              <div class="addon-row" id="row-Sofa">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonSofa">
+                  <label for="addonSofa">Sofa wet shampoo cleaning</label>
+                  <strong>₹250 / seat</strong>
+                </div>
+                <div class="addon-quantity"><label>Number of seats: <input type="number" id="qtySofa" min="1" value="1"></label></div>
+              </div>
 
-<div class="addon-row" id="row-mattress">
-<div class="addon-top">
-<input type="checkbox" id="addonMattress">
-<label for="addonMattress">Mattress shampoo cleaning</label>
-<strong>₹499 / bed</strong>
-</div>
-<div class="addon-quantity">
-<label for="qtyMattress" style="font-size:12px">How many beds / mattresses?</label>
-<input type="number" id="qtyMattress" min="1" max="100" value="1" aria-label="Number of mattresses">
-</div>
-</div>
+              <div class="addon-row" id="row-Mattress">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonMattress">
+                  <label for="addonMattress">Mattress shampoo cleaning</label>
+                  <strong>₹499 / bed</strong>
+                </div>
+                <div class="addon-quantity"><label>Number of beds: <input type="number" id="qtyMattress" min="1" value="1"></label></div>
+              </div>
 
-<div class="addon-row" id="row-wall">
-<div class="addon-top">
-<input type="checkbox" id="addonWall">
-<label for="addonWall">Wall cleaning – wet wipe & dry cleaning</label>
-<strong>₹700 / room</strong>
-</div>
-<div class="addon-quantity">
-<label for="qtyWall" style="font-size:12px">How many rooms need wall cleaning?</label>
-<input type="number" id="qtyWall" min="1" max="100" value="1" aria-label="Number of rooms for wall cleaning">
-</div>
-</div>
-</div>
-</div>
+              <div class="addon-row" id="row-Wall">
+                <div class="addon-top">
+                  <input type="checkbox" id="addonWall">
+                  <label for="addonWall">Wall cleaning – wet wipe & dry cleaning</label>
+                  <strong>₹700 / room</strong>
+                </div>
+                <div class="addon-quantity"><label>Number of rooms: <input type="number" id="qtyWall" min="1" value="1"></label></div>
+              </div>
+            </div>
+          </div>
 
-<div class="price-preview" id="pricePreview" style="display:none">
-<h4>Your Estimated Price</h4>
-<div id="priceBreakdown"></div>
-<div class="bill-row total"><span>Estimated Total</span><span id="grandTotal">₹0</span></div>
-<p class="price-note">This estimate is based on the selections above. Final service scope and availability will be confirmed by our team.</p>
-</div>
+          <!-- LIVE PRICE CALCULATOR -->
+          <div class="price-preview" id="pricePreview" style="display:none">
+            <h4>Your Price Estimate</h4>
+            <div id="priceBreakdown"></div>
+            <div class="bill-row total"><span>Estimated Total</span><span id="grandTotal">₹0</span></div>
+            <p class="form-note">This is an estimate based on your selections. Our team will confirm the service details and availability.</p>
+          </div>
 
-<div class="field full">
-<label>Your Name *</label>
-<input id="homeName" required placeholder="Enter your full name">
-</div>
-<div class="field">
-<label>Mobile Number *</label>
-<input id="homePhone" type="tel" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile number">
-</div>
-<div class="field">
-<label>Preferred Cleaning Date *</label>
-<input id="homeDate" type="date" required>
-</div>
-<div class="field full">
-<label>Full Address / Location *</label>
-<textarea id="homeAddress" required placeholder="Building, street, area and pincode"></textarea>
-</div>
-<div class="field full">
-<label>Additional Requirements <span class="optional-tag">(Optional)</span></label>
-<textarea id="homeDetails" placeholder="Tell us anything else we should know"></textarea>
-</div>
+          <div class="field">
+            <label for="homeName">Your Name *</label>
+            <input id="homeName" required placeholder="Your full name">
+          </div>
 
-<button class="btn btn-primary form-submit" type="submit">Send Enquiry & Price on WhatsApp →</button>
-</div>
-<p class="form-note">No online payment is required here. Our team will contact you to confirm your booking and service details.</p>
-</form>
-</div>
+          <div class="field">
+            <label for="homePhone">Mobile Number *</label>
+            <input id="homePhone" type="tel" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile number">
+          </div>
 
-<!-- COMMERCIAL FORM -->
-<div class="form-panel" id="commercialForm">
-<h3>Commercial & Industrial Enquiry</h3>
-<p class="form-intro">Request a customised quotation for your business or commercial property.</p>
-<form id="officeForm">
-<div class="form-grid">
-<div class="field"><label>Company Name *</label><input id="officeCompany" required placeholder="Company name"></div>
-<div class="field"><label>Contact Person *</label><input id="officeContact" required placeholder="Your name"></div>
-<div class="field"><label>Mobile Number *</label><input id="officePhone" type="tel" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile"></div>
-<div class="field"><label>Property Area (Sq. Ft.) *</label><input id="officeArea" type="number" min="1" required placeholder="Area in sq. ft."></div>
-<div class="field full"><label>Property Address *</label><textarea id="officeAddress" required placeholder="Complete property address"></textarea></div>
-<div class="field"><label>Preferred Cleaning Date *</label><input id="officeDate" type="date" required></div>
-<div class="field"><label>Property Type *</label>
-<select id="officeType" required>
-<option value="">Select property type</option>
-<option>Office</option><option>Corporate Office</option>
-<option>Commercial Space</option><option>Retail Store</option>
-<option>Warehouse</option><option>Industrial Facility / Factory</option>
-<option>Hotel</option><option>Hospital</option><option>Clinic</option>
-<option>Salon</option><option>Spa</option><option>Restaurant / Café</option>
-<option>School / Educational Institution</option><option>Other</option>
-</select></div>
-<div class="field full"><label>Cleaning Requirements</label><textarea id="officeDetails" placeholder="Desks, chairs, washrooms, pantries, cabins, floors, windows, manpower or other requirements"></textarea></div>
-<button type="submit" class="btn btn-primary form-submit">Request Commercial Quotation on WhatsApp →</button>
-</div>
-<p class="form-note">Our team will assess your requirements and share a customised quotation. No fixed commercial pricing is displayed.</p>
-</form>
-</div>
+          <div class="field full">
+            <label for="homeAddress">Complete Address *</label>
+            <textarea id="homeAddress" required placeholder="Flat number, building, street, area and pincode"></textarea>
+          </div>
 
-<!-- BUNGALOW FORM -->
-<div class="form-panel" id="bungalowForm">
-<h3>Bungalow Deep Cleaning Enquiry</h3>
-<p class="form-intro">Tell us about your bungalow. Our team will prepare a customised quotation based on your property.</p>
-<form id="bungalowFormElement">
-<div class="form-grid">
-<div class="field"><label>Your Name *</label><input id="bungalowName" required placeholder="Your full name"></div>
-<div class="field"><label>Mobile Number *</label><input id="bungalowPhone" type="tel" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile"></div>
-<div class="field"><label>Property Area *</label><input id="bungalowArea" required placeholder="e.g. 2,500 sq. ft."></div>
-<div class="field"><label>Number of Floors</label>
-<select id="bungalowFloors"><option>Ground floor only</option><option>Ground + 1</option><option>Ground + 2</option><option>3 or more floors</option></select>
-</div>
-<div class="field"><label>Property Condition</label>
-<select id="bungalowCondition"><option>Furnished</option><option>Unfurnished / Empty</option><option>Partially furnished</option></select>
-</div>
-<div class="field"><label>Preferred Cleaning Date *</label><input id="bungalowDate" type="date" required></div>
-<div class="field full"><label>Property Address *</label><textarea id="bungalowAddress" required placeholder="Complete bungalow address"></textarea></div>
-<div class="field full"><label>Cleaning Requirements</label><textarea id="bungalowDetails" placeholder="Number of rooms, bathrooms, balconies, terrace, windows and special requirements"></textarea></div>
-<button type="submit" class="btn btn-primary form-submit">Request Bungalow Quotation on WhatsApp →</button>
-</div>
-<p class="form-note">Bungalow cleaning prices are customised after reviewing the property requirements.</p>
-</form>
-</div>
+          <div class="field">
+            <label for="homeDate">Preferred Cleaning Date *</label>
+            <input id="homeDate" type="date" required>
+          </div>
 
-</div>
+          <div class="field">
+            <label for="homeDetails">Additional Requirements <span class="optional-tag">(Optional)</span></label>
+            <input id="homeDetails" placeholder="Any special instructions?">
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">Continue on WhatsApp →</button>
+        </div>
+        <p class="form-note">Submitting this form sends an enquiry to our team. Your booking is confirmed only after our team confirms availability and service details.</p>
+      </form>
+    </div>
+
+    <!-- BUNGALOW FORM -->
+    <div class="form-panel" id="bungalowForm">
+      <h3>Bungalow Deep Cleaning Enquiry</h3>
+      <p class="form-intro">Tell us about your bungalow. Our team will prepare a customised quotation based on your property.</p>
+
+      <form id="bungalowFormElement">
+        <div class="form-grid">
+          <div class="field"><label for="bungalowName">Your Name *</label><input id="bungalowName" required placeholder="Your full name"></div>
+          <div class="field"><label for="bungalowPhone">Mobile Number *</label><input id="bungalowPhone" type="tel" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile"></div>
+          <div class="field"><label for="bungalowArea">Property Area *</label><input id="bungalowArea" required placeholder="e.g. 2,500 sq. ft."></div>
+          <div class="field">
+            <label for="bungalowFloors">Number of Floors</label>
+            <select id="bungalowFloors"><option>Ground floor only</option><option>Ground + 1</option><option>Ground + 2</option><option>3 or more floors</option></select>
+          </div>
+          <div class="field">
+            <label for="bungalowCondition">Property Condition</label>
+            <select id="bungalowCondition"><option>Furnished</option><option>Unfurnished / Empty</option><option>Partially furnished</option></select>
+          </div>
+          <div class="field"><label for="bungalowDate">Preferred Cleaning Date *</label><input id="bungalowDate" type="date" required></div>
+          <div class="field full"><label for="bungalowAddress">Property Address *</label><textarea id="bungalowAddress" required placeholder="Complete bungalow address"></textarea></div>
+          <div class="field full"><label for="bungalowDetails">Cleaning Requirements</label><textarea id="bungalowDetails" placeholder="Number of rooms, bathrooms, balconies, terrace, windows and special requirements"></textarea></div>
+          <button type="submit" class="btn btn-primary form-submit">Request Bungalow Quotation on WhatsApp →</button>
+        </div>
+        <p class="form-note">Bungalow cleaning prices are customised after reviewing the property requirements.</p>
+      </form>
+    </div>
+
+    <!-- COMMERCIAL FORM -->
+    <div class="form-panel" id="commercialForm">
+      <h3>Commercial / Corporate / Industrial Enquiry</h3>
+      <p class="form-intro">Share your business cleaning requirements and our team will contact you with a customised quotation.</p>
+
+      <form id="officeForm">
+        <div class="form-grid">
+          <div class="field"><label for="officeCompany">Company / Business Name *</label><input id="officeCompany" required placeholder="Company name"></div>
+          <div class="field"><label for="officeContact">Contact Person *</label><input id="officeContact" required placeholder="Your name"></div>
+          <div class="field"><label for="officePhone">Mobile Number *</label><input id="officePhone" type="tel" maxlength="10" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile"></div>
+          <div class="field"><label for="officeArea">Approximate Area (sq. ft.) *</label><input id="officeArea" type="number" min="1" required placeholder="e.g. 3000"></div>
+          <div class="field">
+            <label for="officeType">Property Type *</label>
+            <select id="officeType" required>
+              <option value="">Select property type</option>
+              <option>Office / Corporate</option><option>Industrial / Factory</option>
+              <option>Hotel</option><option>Hospital</option><option>Clinic</option>
+              <option>Salon</option><option>Spa</option><option>Restaurant / Café</option>
+              <option>Retail Store</option><option>School / Educational Institution</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="officeDate">Preferred Cleaning Date *</label><input id="officeDate" type="date" required></div>
+          <div class="field full"><label for="officeAddress">Complete Business Address *</label><textarea id="officeAddress" required placeholder="Complete address with area and pincode"></textarea></div>
+          <div class="field full"><label for="officeDetails">Cleaning Requirements</label><textarea id="officeDetails" placeholder="Desks, chairs, washrooms, pantries, cabins, floors, windows, manpower or other requirements"></textarea></div>
+          <button type="submit" class="btn btn-primary form-submit">Request Commercial Quotation on WhatsApp →</button>
+        </div>
+        <p class="form-note">Commercial and industrial quotations are prepared according to your site area, scope and manpower requirements.</p>
+      </form>
+    </div>
+  </div>
 </section>
 
+<!-- INCLUDED / NOT INCLUDED: BELOW BOOKING -->
+<section class="scope-section" id="cleaning-scope">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">CLEAR SERVICE SCOPE</div>
+      <h2>What’s Included & What’s Not Included</h2>
+      <p>Review the standard apartment deep-cleaning scope before confirming your booking.</p>
+    </div>
+
+    <div class="scope-grid">
+      <div class="scope-card">
+        <h3>✓ What’s Included</h3>
+        <ul class="scope-list">
+          <li>Room floor scrubbing</li>
+          <li>Ceiling and fan dusting</li>
+          <li>Cabinet exterior cleaning</li>
+          <li>Kitchen tiles and slabs</li>
+          <li>Kitchen sink and under-sink area</li>
+          <li>Stove and accessible appliance exteriors</li>
+          <li>Bathroom floor scrubbing</li>
+          <li>Toilet seat and fixtures</li>
+          <li>Washbasin and fixtures</li>
+          <li>Balcony cleaning</li>
+          <li>Doors cleaning</li>
+          <li>Accessible windows and mirrors</li>
+          <li>Switchboards and fixtures</li>
+        </ul>
+      </div>
+
+      <div class="scope-card exclusions">
+        <h3>– What’s Not Included</h3>
+        <ul class="scope-list">
+          <li>Removal of paint stains</li>
+          <li>Glue and sticker removal</li>
+          <li>Terrace cleaning</li>
+          <li>Hard-to-reach areas</li>
+          <li>Exterior glass on upper floors without balcony access</li>
+        </ul>
+      </div>
+    </div>
+    <p class="scope-note">Optional services such as kitchen interiors, chimney, refrigerator, microwave, sofa, mattress and wall cleaning can be selected in the booking form.</p>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">WHY SHREYA CLEANING</div>
+      <h2>Careful Cleaning. Professional Service.</h2>
+      <p>We focus on making homes and workplaces cleaner, fresher and more comfortable.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card"><span>👨‍🔧</span><h3>Professional Team</h3><p>Cleaning staff supported by suitable tools and equipment.</p></div>
+      <div class="why-card"><span>✨</span><h3>Detailed Cleaning</h3><p>Attention to the selected cleaning scope and requirements.</p></div>
+      <div class="why-card"><span>📅</span><h3>Flexible Scheduling</h3><p>Choose a preferred date and our team will confirm availability.</p></div>
+      <div class="why-card"><span>🏠</span><h3>Multiple Services</h3><p>Residential, commercial, corporate and industrial cleaning solutions.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">HOW IT WORKS</div>
+      <h2>Book in Four Simple Steps</h2>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-card"><div class="process-number">1</div><h3>Select a Service</h3><p>Choose your home or business cleaning requirement.</p></div>
+      <div class="process-card"><div class="process-number">2</div><h3>Share Details</h3><p>Enter your address, contact number and preferred date.</p></div>
+      <div class="process-card"><div class="process-number">3</div><h3>Get Confirmation</h3><p>Our team checks availability and confirms the details.</p></div>
+      <div class="process-card"><div class="process-number">4</div><h3>Enjoy a Cleaner Space</h3><p>Our team visits as scheduled to complete the agreed service.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
 <section class="cta">
-<div class="container">
-<h2>Ready for a Cleaner Space?</h2>
-<p>Contact Shreya Cleaning Services for residential, bungalow and commercial cleaning solutions in Mumbai.</p>
-<a href="https://wa.me/918657550058" class="btn btn-white" target="_blank">WhatsApp Us Now</a>
-<a href="tel:+919321879581" class="btn btn-outline" style="background:transparent;color:white;border-color:#ffffff80">Call Our Team</a>
-</div>
+  <div class="container">
+    <h2>Ready for a Cleaner Space?</h2>
+    <p>Contact Shreya Cleaning Services for residential, bungalow and commercial cleaning solutions in Mumbai.</p>
+    <a href="https://wa.me/918657550058" class="btn btn-white" target="_blank" rel="noopener">WhatsApp Us Now</a>
+    <a href="tel:+919321879581" class="btn btn-outline" style="background:transparent;color:white;border-color:#ffffff80">Call Our Team</a>
+  </div>
 </section>
 
+<!-- FAQ -->
 <section id="faq">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
-<h2>Everything You Need to Know</h2>
-</div>
-<div class="faq-list">
-<details class="faq-item"><summary>What is included in apartment deep cleaning?</summary><p>Room floor scrubbing, ceiling and fan dusting, cabinet exterior, kitchen tiles and slabs, sink and under-sink area, stove and appliance exteriors, bathroom floors, toilet and washbasin fixtures, balcony, doors, accessible windows, mirrors and switchboards.</p></details>
-<details class="faq-item"><summary>What is excluded from apartment packages?</summary><p>Paint stain, glue and sticker removal, terrace cleaning, hard-to-reach areas and exterior glass on upper floors without balcony access are excluded.</p></details>
-<details class="faq-item"><summary>How much is standalone kitchen cleaning?</summary><p>Kitchen deep cleaning is ₹2,499 per kitchen.</p></details>
-<details class="faq-item"><summary>How much is bathroom deep cleaning?</summary><p>₹1,999 for a package covering 2 bathrooms.</p></details>
-<details class="faq-item"><summary>How is sofa cleaning charged?</summary><p>Sofa wet shampoo cleaning is ₹250 per seat. Select the number of seats in the booking form to see your estimated price.</p></details>
-<details class="faq-item"><summary>How much is wall cleaning?</summary><p>Wall cleaning using wet wipe and dry cleaning is ₹700 per room. Select the number of rooms in the add-on section.</p></details>
-<details class="faq-item"><summary>How much is mattress cleaning?</summary><p>Mattress shampoo cleaning is ₹499 per bed.</p></details>
-<details class="faq-item"><summary>Can I choose additional services?</summary><p>Yes. You can add kitchen interiors, chimney, refrigerator, microwave, sofa, mattress and wall cleaning to your apartment package.</p></details>
-<details class="faq-item"><summary>Do you provide bungalow cleaning?</summary><p>Yes. Bungalow cleaning is quoted separately according to property size, floors and cleaning requirements.</p></details>
-<details class="faq-item"><summary>Do you provide commercial and industrial cleaning?</summary><p>Yes. We provide office, corporate, industrial, hotel, hospital, clinic, salon, spa, restaurant and other commercial cleaning services. Contact us for a customised quotation.</p></details>
-<details class="faq-item"><summary>Is my booking confirmed after submitting the form?</summary><p>No. Submitting an enquiry sends your details to our team. Your booking is confirmed only after our team confirms availability and service details.</p></details>
-</div>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
+      <h2>Everything You Need to Know</h2>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item"><summary>What is included in apartment deep cleaning?</summary><p>Room floor scrubbing, ceiling and fan dusting, cabinet exterior, kitchen tiles and slabs, sink and under-sink area, stove and accessible appliance exteriors, bathroom floors, toilet and washbasin fixtures, balcony, doors, accessible windows, mirrors and switchboards.</p></details>
+      <details class="faq-item"><summary>What is excluded from apartment packages?</summary><p>Paint stain, glue and sticker removal, terrace cleaning, hard-to-reach areas and exterior glass on upper floors without balcony access are excluded.</p></details>
+      <details class="faq-item"><summary>Can I add extra services to my apartment booking?</summary><p>Yes. You can select kitchen interiors, chimney, refrigerator, microwave, sofa, mattress and wall cleaning as optional add-ons in the booking form.</p></details>
+      <details class="faq-item"><summary>Can I book only kitchen or bathroom cleaning?</summary><p>Yes. Kitchen and bathroom deep cleaning can be selected as standalone services in the booking form.</p></details>
+      <details class="faq-item"><summary>How is sofa or mattress cleaning calculated?</summary><p>Select the number of sofa seats or mattresses in the booking form. Your estimated price will be calculated automatically.</p></details>
+      <details class="faq-item"><summary>Do you provide bungalow cleaning?</summary><p>Yes. Bungalow cleaning is quoted separately according to property size, floors and cleaning requirements.</p></details>
+      <details class="faq-item"><summary>Do you provide commercial and industrial cleaning?</summary><p>Yes. We provide office, corporate, industrial, hotel, hospital, clinic, salon, spa, restaurant and other commercial cleaning services. Contact us for a customised quotation.</p></details>
+      <details class="faq-item"><summary>Is my booking confirmed after submitting the form?</summary><p>No. Submitting an enquiry sends your details to our team. Your booking is confirmed only after our team confirms availability and service details.</p></details>
+    </div>
+  </div>
 </section>
 
+<!-- CONTACT -->
 <section class="contact" id="contact">
-<div class="container">
-<div class="section-heading">
-<div class="eyebrow">CONTACT US</div>
-<h2>Let's Make Your Space Shine</h2>
-<p>Get in touch for your home or business cleaning requirements.</p>
-</div>
-<div class="contact-grid">
-<div class="contact-card"><div style="font-size:26px">📞</div><h3>Call Us</h3><p><a href="tel:+919321879581">9321879581</a></p><p><a href="tel:+918657550058">8657550058</a></p></div>
-<div class="contact-card"><div style="font-size:26px">💬</div><h3>WhatsApp</h3><p><a href="https://wa.me/918657550058" target="_blank">8657550058 – Send Enquiry</a></p></div>
-<div class="contact-card"><div style="font-size:26px">✉️</div><h3>Email Us</h3><p><a href="mailto:cleaningservicesshreya@gmail.com">cleaningservicesshreya@gmail.com</a></p></div>
-</div>
-</div>
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">CONTACT US</div>
+      <h2>Let’s Make Your Space Shine</h2>
+      <p>Get in touch for your home or business cleaning requirements.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card"><div style="font-size:26px">📞</div><h3>Call Us</h3><p><a href="tel:+919321879581">9321879581</a></p><p><a href="tel:+918657550058">8657550058</a></p></div>
+      <div class="contact-card"><div style="font-size:26px">💬</div><h3>WhatsApp</h3><p><a href="https://wa.me/918657550058" target="_blank" rel="noopener">8657550058 – Send Enquiry</a></p></div>
+      <div class="contact-card"><div style="font-size:26px">✉️</div><h3>Email Us</h3><p><a href="mailto:cleaningservicesshreya@gmail.com">cleaningservicesshreya@gmail.com</a></p></div>
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<div class="container">
-<div class="footer-grid">
-<div><h3>✦ SHREYA CLEANING SERVICES</h3><p>Professional residential, bungalow and commercial cleaning services in Mumbai. Making homes and workplaces cleaner, fresher and more comfortable.</p></div>
-<div class="footer-links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Home Services</a><a href="#home-prices">Apartment Prices</a><a href="#corporate">Corporate Services</a><a href="#booking">Book a Service</a><a href="#faq">FAQs</a></div>
-<div class="footer-links"><h3>Connect With Us</h3><a href="https://www.instagram.com/shreyacleaningmumbai/" target="_blank">Instagram</a><a href="https://wa.me/918657550058" target="_blank">WhatsApp</a><a href="mailto:cleaningservicesshreya@gmail.com">Email</a></div>
-</div>
-<div class="footer-bottom">
-<span>© <span id="year"></span> Shreya Cleaning Services. All rights reserved.</span>
-<span>Professional Cleaning Services | Mumbai</span>
-</div>
-</div>
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3>✦ SHREYA CLEANING SERVICES</h3><p>Professional residential, bungalow and commercial cleaning services in Mumbai. Making homes and workplaces cleaner, fresher and more comfortable.</p></div>
+      <div class="footer-links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Home Services</a><a href="#corporate">Corporate Services</a><a href="#booking">Book a Service</a><a href="#cleaning-scope">Cleaning Scope</a><a href="#faq">FAQs</a></div>
+      <div class="footer-links"><h3>Connect With Us</h3><a href="https://www.instagram.com/shreyacleaningmumbai/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/918657550058" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:cleaningservicesshreya@gmail.com">Email</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Shreya Cleaning Services. All rights reserved.</span>
+      <span>Professional Cleaning Services | Mumbai</span>
+    </div>
+  </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/918657550058" target="_blank" aria-label="WhatsApp">✆</a>
+<a class="float-wa" href="https://wa.me/918657550058" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
 <div class="mobile-bar">
-<a class="btn btn-outline" href="tel:+919321879581">☎ Call Now</a>
-<a class="btn btn-primary" href="#booking">Book Cleaning</a>
+  <a class="btn btn-outline" href="tel:+919321879581">☎ Call Now</a>
+  <a class="btn btn-primary" href="#booking">Book Cleaning</a>
 </div>
 
 <script>
-const WHATSAPP="918657550058";
+const WHATSAPP = "918657550058";
 
-function sendWhatsApp(message){
-window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message),"_blank");
+function sendWhatsApp(message) {
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(message), "_blank");
 }
 
-function val(id){
-return document.getElementById(id).value.trim();
+function val(id) {
+  return document.getElementById(id).value.trim();
 }
 
-function money(number){
-return "₹"+Number(number).toLocaleString("en-IN");
+function money(number) {
+  return "₹" + Number(number).toLocaleString("en-IN");
 }
 
-function validPhone(phone){
-return /^[6-9][0-9]{9}$/.test(phone);
+function validPhone(phone) {
+  return /^[6-9][0-9]{9}$/.test(phone);
 }
 
-function showTab(id,button){
-document.querySelectorAll(".form-panel").forEach(p=>p.classList.remove("active"));
-document.querySelectorAll(".tab-btn").forEach(b=>b.classList.remove("active"));
-document.getElementById(id).classList.add("active");
-if(button)button.classList.add("active");
+function showTab(id, button) {
+  document.querySelectorAll(".form-panel").forEach(panel => panel.classList.remove("active"));
+  document.querySelectorAll(".tab-btn").forEach(tab => tab.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+  if (button) button.classList.add("active");
 }
 
-function showEnquiry(id){
-const buttons=[...document.querySelectorAll(".tab-btn")];
-const index=id==="commercialForm"?1:id==="bungalowForm"?2:0;
-showTab(id,buttons[index]);
-document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+function showEnquiry(id) {
+  const buttons = [...document.querySelectorAll(".tab-btn")];
+  const index = id === "commercialForm" ? 2 : id === "bungalowForm" ? 1 : 0;
+  showTab(id, buttons[index]);
 }
 
-function selectService(service){
-document.getElementById("homeService").value=service;
-updateServiceFields();
-calculatePrice();
-document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+function selectService(service) {
+  showEnquiry("homeFormPanel");
+  document.getElementById("homeService").value = service;
+  updateServiceFields();
+  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
 }
 
-const apartmentPrices={
-"Furnished":{"1 BHK":3999,"2 BHK":5999,"3 BHK":6499,"4 BHK":7499,"5 BHK":8499},
-"Unfurnished / Empty":{"1 BHK":3600,"2 BHK":4500,"3 BHK":5500,"4 BHK":6500,"5 BHK":7300}
+const apartmentPrices = {
+  "Furnished": {
+    "1 BHK":3999, "2 BHK":5999, "3 BHK":6499, "4 BHK":7499, "5 BHK":8499
+  },
+  "Unfurnished / Empty": {
+    "1 BHK":3600, "2 BHK":4500, "3 BHK":5500, "4 BHK":6500, "5 BHK":7300
+  }
 };
 
-const addonConfig=[
-{id:"Kitchen",name:"Kitchen interiors with trolley",price:499,unit:"kitchen",quantity:"qtyKitchen"},
-{id:"Chimney",name:"Chimney cleaning",price:399,unit:"chimney",quantity:"qtyChimney"},
-{id:"Fridge",name:"Refrigerator cleaning",price:499,unit:"refrigerator",quantity:"qtyFridge"},
-{id:"Microwave",name:"Microwave cleaning",price:199,unit:"microwave",quantity:"qtyMicrowave"},
-{id:"Sofa",name:"Sofa wet shampoo cleaning",price:250,unit:"seat",quantity:"qtySofa"},
-{id:"Mattress",name:"Mattress shampoo cleaning",price:499,unit:"bed",quantity:"qtyMattress"},
-{id:"Wall",name:"Wall cleaning – wet wipe & dry cleaning",price:700,unit:"room",quantity:"qtyWall"}
+const addonConfig = [
+  {id:"Kitchen",name:"Kitchen interiors with trolley",price:499,unit:"kitchen",quantity:"qtyKitchen"},
+  {id:"Chimney",name:"Chimney cleaning",price:399,unit:"chimney",quantity:"qtyChimney"},
+  {id:"Fridge",name:"Refrigerator cleaning",price:499,unit:"refrigerator",quantity:"qtyFridge"},
+  {id:"Microwave",name:"Microwave cleaning",price:199,unit:"microwave",quantity:"qtyMicrowave"},
+  {id:"Sofa",name:"Sofa wet shampoo cleaning",price:250,unit:"seat",quantity:"qtySofa"},
+  {id:"Mattress",name:"Mattress shampoo cleaning",price:499,unit:"bed",quantity:"qtyMattress"},
+  {id:"Wall",name:"Wall cleaning – wet wipe & dry cleaning",price:700,unit:"room",quantity:"qtyWall"}
 ];
 
-const serviceSelect=document.getElementById("homeService");
+const serviceSelect = document.getElementById("homeService");
 
-function updateServiceFields(){
-const service=serviceSelect.value;
-const full=service==="Full Home Deep Cleaning"||service==="Move-in / Move-out Cleaning";
+function updateServiceFields() {
+  const service = serviceSelect.value;
+  const full = service === "Full Home Deep Cleaning" || service === "Move-in / Move-out Cleaning";
 
-document.getElementById("homeSizeField").style.display=full?"flex":"none";
-document.getElementById("conditionField").style.display=full?"flex":"none";
-document.getElementById("addonsField").style.display=full?"block":"none";
+  document.getElementById("homeSizeField").style.display = full ? "flex" : "none";
+  document.getElementById("conditionField").style.display = full ? "flex" : "none";
+  document.getElementById("addonsField").style.display = full ? "block" : "none";
 
-const qtyField=document.getElementById("standaloneQuantity");
-const qtyLabel=document.getElementById("standaloneQuantityLabel");
-const hint=document.getElementById("standaloneHint");
-const qty=document.getElementById("standaloneQty");
+  const qtyField = document.getElementById("standaloneQuantity");
+  const qtyLabel = document.getElementById("standaloneQuantityLabel");
+  const hint = document.getElementById("standaloneHint");
+  const qty = document.getElementById("standaloneQty");
 
-qtyField.style.display="none";
-qty.required=false;
-qty.min=1;
-qty.value=1;
+  qtyField.style.display = "none";
+  qty.required = false;
+  qty.readOnly = false;
+  qty.min = 1;
+  qty.value = 1;
 
-if(service==="Sofa Deep Cleaning"){
-qtyField.style.display="flex";
-qty.required=true;
-qtyLabel.textContent="How many sofa seats do you have? *";
-hint.textContent="₹250 per seat. Example: 5 seats = ₹1,250.";
-}
-else if(service==="Mattress Cleaning"){
-qtyField.style.display="flex";
-qty.required=true;
-qtyLabel.textContent="How many beds / mattresses? *";
-hint.textContent="₹499 per bed.";
-}
-else if(service==="Bathroom Deep Cleaning"){
-qtyField.style.display="flex";
-qtyLabel.textContent="Bathroom package";
-qty.value=2;
-qty.readOnly=true;
-hint.textContent="₹1,999 for 2 bathrooms.";
-}
-else{
-qty.readOnly=false;
-}
+  if (service === "Sofa Deep Cleaning") {
+    qtyField.style.display = "flex";
+    qty.required = true;
+    qtyLabel.textContent = "How many sofa seats do you have? *";
+    hint.textContent = "₹250 per seat. Example: 5 seats = ₹1,250.";
+  } else if (service === "Mattress Cleaning") {
+    qtyField.style.display = "flex";
+    qty.required = true;
+    qtyLabel.textContent = "How many beds / mattresses? *";
+    hint.textContent = "₹499 per bed.";
+  } else if (service === "Bathroom Deep Cleaning") {
+    qtyField.style.display = "flex";
+    qtyLabel.textContent = "Bathroom package";
+    qty.value = 2;
+    qty.readOnly = true;
+    hint.textContent = "The standalone bathroom package covers 2 bathrooms.";
+  }
 
-if(!full){
-addonConfig.forEach(a=>{
-document.getElementById("addon"+a.id).checked=false;
-document.getElementById("row-"+a.id).classList.remove("selected");
-});
-}
+  if (!full) {
+    addonConfig.forEach(addon => {
+      document.getElementById("addon" + addon.id).checked = false;
+      document.getElementById("row-" + addon.id).classList.remove("selected");
+    });
+  }
 
-calculatePrice();
+  calculatePrice();
 }
 
-function addonTotal(){
-let total=0;
-const items=[];
-addonConfig.forEach(a=>{
-const checked=document.getElementById("addon"+a.id).checked;
-const quantity=Math.max(1,Number(document.getElementById(a.quantity).value)||1);
-if(checked){
-const cost=a.price*quantity;
-total+=cost;
-items.push({name:a.name,quantity:quantity,unit:a.unit,price:a.price,total:cost});
-}
-});
-return {total,items};
+function addonTotal() {
+  let total = 0;
+  const items = [];
+
+  addonConfig.forEach(addon => {
+    const checked = document.getElementById("addon" + addon.id).checked;
+    const quantity = Math.max(1, Number(document.getElementById(addon.quantity).value) || 1);
+
+    if (checked) {
+      const cost = addon.price * quantity;
+      total += cost;
+      items.push({
+        name:addon.name,
+        quantity,
+        unit:addon.unit,
+        price:addon.price,
+        total:cost
+      });
+    }
+  });
+
+  return {total,items};
 }
 
-function calculatePrice(){
-const service=serviceSelect.value;
-const full=service==="Full Home Deep Cleaning"||service==="Move-in / Move-out Cleaning";
-const preview=document.getElementById("pricePreview");
-const breakdown=document.getElementById("priceBreakdown");
+function calculatePrice() {
+  const service = serviceSelect.value;
+  const full = service === "Full Home Deep Cleaning" || service === "Move-in / Move-out Cleaning";
+  const preview = document.getElementById("pricePreview");
+  const breakdown = document.getElementById("priceBreakdown");
 
-if(!service){
-preview.style.display="none";
-return;
-}
+  if (!service) {
+    preview.style.display = "none";
+    return;
+  }
 
-let base=0;
-let baseLabel="";
-let extra=0;
-let rows=[];
+  let base = 0;
+  let rows = [];
 
-if(full){
-const size=val("homeSize");
-const condition=val("homeCondition");
-base=apartmentPrices[condition]?.[size]||0;
-baseLabel=condition+" "+size+" apartment deep cleaning";
-if(!base){
-preview.style.display="none";
-return;
-}
-rows.push({name:baseLabel,price:base});
-const addons=addonTotal();
-extra=addons.total;
-addons.items.forEach(a=>{
-rows.push({name:a.name+" ("+a.quantity+" "+a.unit+(a.quantity>1?"s":"")+")",price:a.total});
-});
-}
-else if(service==="Kitchen Deep Cleaning"){
-base=2499;baseLabel="Kitchen deep cleaning";rows.push({name:baseLabel,price:base});
-}
-else if(service==="Bathroom Deep Cleaning"){
-base=1999;baseLabel="Bathroom deep cleaning (2 bathrooms)";rows.push({name:baseLabel,price:base});
-}
-else if(service==="Sofa Deep Cleaning"){
-const qty=Math.max(1,Number(val("standaloneQty"))||1);
-base=qty*250;
-baseLabel="Sofa wet shampoo cleaning ("+qty+" seats)";
-rows.push({name:baseLabel,price:base});
-}
-else if(service==="Mattress Cleaning"){
-const qty=Math.max(1,Number(val("standaloneQty"))||1);
-base=qty*499;
-baseLabel="Mattress shampoo cleaning ("+qty+" beds)";
-rows.push({name:baseLabel,price:base});
-}
-else{
-preview.style.display="none";
-return;
-}
+  if (full) {
+    const size = val("homeSize");
+    const condition = val("homeCondition");
+    base = apartmentPrices[condition]?.[size] || 0;
 
-const total=base+extra;
-breakdown.innerHTML="";
-rows.forEach(row=>{
-const line=document.createElement("div");
-line.className="bill-row";
-const name=document.createElement("span");
-const amount=document.createElement("span");
-name.textContent=row.name;
-amount.textContent=money(row.price);
-line.append(name,amount);
-breakdown.appendChild(line);
-});
-document.getElementById("grandTotal").textContent=money(total);
-preview.style.display="block";
+    if (!base) {
+      preview.style.display = "none";
+      return;
+    }
+
+    rows.push({name:condition + " " + size + " apartment deep cleaning",price:base});
+
+    const addons = addonTotal();
+    addons.items.forEach(addon => {
+      rows.push({
+        name:addon.name + " (" + addon.quantity + " " + addon.unit + (addon.quantity > 1 ? "s" : "") + ")",
+        price:addon.total
+      });
+    });
+
+  } else if (service === "Kitchen Deep Cleaning") {
+    base = 2499;
+    rows.push({name:"Kitchen deep cleaning",price:base});
+
+  } else if (service === "Bathroom Deep Cleaning") {
+    base = 1999;
+    rows.push({name:"Bathroom deep cleaning (2 bathrooms)",price:base});
+
+  } else if (service === "Sofa Deep Cleaning") {
+    const quantity = Math.max(1,Number(val("standaloneQty")) || 1);
+    base = quantity * 250;
+    rows.push({name:"Sofa wet shampoo cleaning (" + quantity + " seats)",price:base});
+
+  } else if (service === "Mattress Cleaning") {
+    const quantity = Math.max(1,Number(val("standaloneQty")) || 1);
+    base = quantity * 499;
+    rows.push({name:"Mattress shampoo cleaning (" + quantity + " beds)",price:base});
+
+  } else {
+    preview.style.display = "none";
+    return;
+  }
+
+  const total = rows.reduce((sum,row) => sum + row.price,0);
+  breakdown.innerHTML = "";
+
+  rows.forEach(row => {
+    const line = document.createElement("div");
+    line.className = "bill-row";
+
+    const name = document.createElement("span");
+    const amount = document.createElement("span");
+
+    name.textContent = row.name;
+    amount.textContent = money(row.price);
+    line.append(name,amount);
+    breakdown.appendChild(line);
+  });
+
+  document.getElementById("grandTotal").textContent = money(total);
+  preview.style.display = "block";
 }
 
 serviceSelect.addEventListener("change",updateServiceFields);
-["homeSize","homeCondition","standaloneQty"].forEach(id=>{
-document.getElementById(id).addEventListener("input",calculatePrice);
-document.getElementById(id).addEventListener("change",calculatePrice);
+
+["homeSize","homeCondition","standaloneQty"].forEach(id => {
+  document.getElementById(id).addEventListener("input",calculatePrice);
+  document.getElementById(id).addEventListener("change",calculatePrice);
 });
 
-addonConfig.forEach(a=>{
-const checkbox=document.getElementById("addon"+a.id);
-const quantity=document.getElementById(a.quantity);
-checkbox.addEventListener("change",()=>{
-document.getElementById("row-"+a.id).classList.toggle("selected",checkbox.checked);
-calculatePrice();
-});
-quantity.addEventListener("input",calculatePrice);
-quantity.addEventListener("change",calculatePrice);
+addonConfig.forEach(addon => {
+  const checkbox = document.getElementById("addon" + addon.id);
+  const quantity = document.getElementById(addon.quantity);
+
+  checkbox.addEventListener("change",() => {
+    document.getElementById("row-" + addon.id).classList.toggle("selected",checkbox.checked);
+    calculatePrice();
+  });
+
+  quantity.addEventListener("input",calculatePrice);
+  quantity.addEventListener("change",calculatePrice);
 });
 
 updateServiceFields();
 
-// Today's date as minimum booking date.
-const today=new Date();
-const dateString=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split("T")[0];
-document.querySelectorAll('input[type="date"]').forEach(input=>input.min=dateString);
-document.getElementById("year").textContent=new Date().getFullYear();
+/* Set today's date as the earliest selectable date. */
+const today = new Date();
+const dateString = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split("T")[0];
+document.querySelectorAll('input[type="date"]').forEach(input => input.min = dateString);
 
-// Mobile navigation.
-document.getElementById("menuBtn").addEventListener("click",()=>{
-document.getElementById("navLinks").classList.toggle("open");
-});
-document.querySelectorAll("#navLinks a").forEach(link=>{
-link.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open"));
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* Mobile navigation */
+document.getElementById("menuBtn").addEventListener("click",() => {
+  document.getElementById("navLinks").classList.toggle("open");
 });
 
-// HOME ENQUIRY
-document.getElementById("homeForm").addEventListener("submit",function(e){
-e.preventDefault();
-
-const service=val("homeService");
-const phone=val("homePhone");
-if(!validPhone(phone)){
-alert("Please enter a valid 10-digit Indian mobile number.");
-return;
-}
-
-const full=service==="Full Home Deep Cleaning"||service==="Move-in / Move-out Cleaning";
-let base=0;
-let lines=[];
-let total=0;
-
-if(full){
-const size=val("homeSize");
-const condition=val("homeCondition");
-base=apartmentPrices[condition]?.[size]||0;
-if(!base){alert("Please select your apartment size.");return;}
-lines.push(condition+" "+size+" apartment deep cleaning: "+money(base));
-
-const addons=addonTotal();
-addons.items.forEach(a=>{
-lines.push(a.name+" – "+a.quantity+" "+a.unit+(a.quantity>1?"s":"")+" × "+money(a.price)+": "+money(a.total));
-});
-total=base+addons.total;
-}
-else if(service==="Kitchen Deep Cleaning"){
-base=2499;total=base;lines.push("Kitchen deep cleaning: ₹2,499");
-}
-else if(service==="Bathroom Deep Cleaning"){
-base=1999;total=base;lines.push("Bathroom deep cleaning – 2 bathrooms: ₹1,999");
-}
-else if(service==="Sofa Deep Cleaning"){
-const qty=Math.max(1,Number(val("standaloneQty"))||1);
-base=qty*250;total=base;
-lines.push("Sofa wet shampoo cleaning: "+qty+" seats × ₹250 = "+money(base));
-}
-else if(service==="Mattress Cleaning"){
-const qty=Math.max(1,Number(val("standaloneQty"))||1);
-base=qty*499;total=base;
-lines.push("Mattress shampoo cleaning: "+qty+" beds × ₹499 = "+money(base));
-}
-
-const message=[
-"Hello Shreya Cleaning Services!",
-"",
-"I would like to book a residential cleaning service.",
-"",
-"SELECTED SERVICE: "+service,
-"",
-"PRICE BREAKDOWN",
-...lines,
-"",
-"ESTIMATED TOTAL: "+money(total),
-"",
-"CUSTOMER DETAILS",
-"Name: "+val("homeName"),
-"Mobile: "+phone,
-"Address: "+val("homeAddress"),
-"Preferred Date: "+val("homeDate"),
-"Additional Requirements: "+(val("homeDetails")||"None"),
-"",
-"Please confirm availability and booking details."
-].join("\n");
-
-sendWhatsApp(message);
+document.querySelectorAll("#navLinks a").forEach(link => {
+  link.addEventListener("click",() => document.getElementById("navLinks").classList.remove("open"));
 });
 
-// COMMERCIAL ENQUIRY
-document.getElementById("officeForm").addEventListener("submit",function(e){
-e.preventDefault();
-const phone=val("officePhone");
-if(!validPhone(phone)){alert("Please enter a valid 10-digit mobile number.");return;}
+/* HOME ENQUIRY */
+document.getElementById("homeForm").addEventListener("submit",function(event) {
+  event.preventDefault();
 
-const message=[
-"Hello Shreya Cleaning Services!",
-"I would like a commercial / corporate / industrial cleaning quotation.",
-"",
-"Company: "+val("officeCompany"),
-"Contact Person: "+val("officeContact"),
-"Mobile: "+phone,
-"Property Type: "+val("officeType"),
-"Area: "+val("officeArea")+" sq. ft.",
-"Address: "+val("officeAddress"),
-"Preferred Date: "+val("officeDate"),
-"Requirements: "+(val("officeDetails")||"Not specified"),
-"",
-"Please contact me with a customised quotation."
-].join("\n");
-sendWhatsApp(message);
+  const service = val("homeService");
+  const phone = val("homePhone");
+
+  if (!validPhone(phone)) {
+    alert("Please enter a valid 10-digit Indian mobile number.");
+    return;
+  }
+
+  const full = service === "Full Home Deep Cleaning" || service === "Move-in / Move-out Cleaning";
+  let lines = [];
+  let total = 0;
+
+  if (full) {
+    const size = val("homeSize");
+    const condition = val("homeCondition");
+    const base = apartmentPrices[condition]?.[size] || 0;
+
+    if (!base) {
+      alert("Please select your apartment size.");
+      return;
+    }
+
+    lines.push(condition + " " + size + " apartment deep cleaning: " + money(base));
+    total = base;
+
+    const addons = addonTotal();
+    addons.items.forEach(addon => {
+      lines.push(addon.name + " – " + addon.quantity + " " + addon.unit + (addon.quantity > 1 ? "s" : "") + " × " + money(addon.price) + ": " + money(addon.total));
+    });
+    total += addons.total;
+
+  } else if (service === "Kitchen Deep Cleaning") {
+    total = 2499;
+    lines.push("Kitchen deep cleaning: " + money(total));
+
+  } else if (service === "Bathroom Deep Cleaning") {
+    total = 1999;
+    lines.push("Bathroom deep cleaning – 2 bathrooms: " + money(total));
+
+  } else if (service === "Sofa Deep Cleaning") {
+    const quantity = Math.max(1,Number(val("standaloneQty")) || 1);
+    total = quantity * 250;
+    lines.push("Sofa wet shampoo cleaning: " + quantity + " seats × ₹250 = " + money(total));
+
+  } else if (service === "Mattress Cleaning") {
+    const quantity = Math.max(1,Number(val("standaloneQty")) || 1);
+    total = quantity * 499;
+    lines.push("Mattress shampoo cleaning: " + quantity + " beds × ₹499 = " + money(total));
+  }
+
+  const message = [
+    "Hello Shreya Cleaning Services!",
+    "",
+    "I would like to book a residential cleaning service.",
+    "",
+    "SELECTED SERVICE: " + service,
+    "",
+    "PRICE BREAKDOWN",
+    ...lines,
+    "",
+    "ESTIMATED TOTAL: " + money(total),
+    "",
+    "CUSTOMER DETAILS",
+    "Name: " + val("homeName"),
+    "Mobile: " + phone,
+    "Address: " + val("homeAddress"),
+    "Preferred Date: " + val("homeDate"),
+    "Additional Requirements: " + (val("homeDetails") || "None"),
+    "",
+    "Please confirm availability and booking details."
+  ].join("\n");
+
+  sendWhatsApp(message);
 });
 
-// BUNGALOW ENQUIRY
-document.getElementById("bungalowFormElement").addEventListener("submit",function(e){
-e.preventDefault();
-const phone=val("bungalowPhone");
-if(!validPhone(phone)){alert("Please enter a valid 10-digit mobile number.");return;}
+/* COMMERCIAL ENQUIRY */
+document.getElementById("officeForm").addEventListener("submit",function(event) {
+  event.preventDefault();
 
-const message=[
-"Hello Shreya Cleaning Services!",
-"I would like a bungalow deep cleaning quotation.",
-"",
-"Name: "+val("bungalowName"),
-"Mobile: "+phone,
-"Property Area: "+val("bungalowArea"),
-"Floors: "+val("bungalowFloors"),
-"Property Condition: "+val("bungalowCondition"),
-"Preferred Date: "+val("bungalowDate"),
-"Address: "+val("bungalowAddress"),
-"Requirements: "+(val("bungalowDetails")||"Not specified"),
-"",
-"Please review the details and share a customised quotation."
-].join("\n");
-sendWhatsApp(message);
+  const phone = val("officePhone");
+  if (!validPhone(phone)) {
+    alert("Please enter a valid 10-digit mobile number.");
+    return;
+  }
+
+  const message = [
+    "Hello Shreya Cleaning Services!",
+    "I would like a commercial / corporate / industrial cleaning quotation.",
+    "",
+    "Company: " + val("officeCompany"),
+    "Contact Person: " + val("officeContact"),
+    "Mobile: " + phone,
+    "Property Type: " + val("officeType"),
+    "Area: " + val("officeArea") + " sq. ft.",
+    "Address: " + val("officeAddress"),
+    "Preferred Date: " + val("officeDate"),
+    "Requirements: " + (val("officeDetails") || "Not specified"),
+    "",
+    "Please contact me with a customised quotation."
+  ].join("\n");
+
+  sendWhatsApp(message);
+});
+
+/* BUNGALOW ENQUIRY */
+document.getElementById("bungalowFormElement").addEventListener("submit",function(event) {
+  event.preventDefault();
+
+  const phone = val("bungalowPhone");
+  if (!validPhone(phone)) {
+    alert("Please enter a valid 10-digit mobile number.");
+    return;
+  }
+
+  const message = [
+    "Hello Shreya Cleaning Services!",
+    "I would like a bungalow deep cleaning quotation.",
+    "",
+    "Name: " + val("bungalowName"),
+    "Mobile: " + phone,
+    "Property Area: " + val("bungalowArea"),
+    "Floors: " + val("bungalowFloors"),
+    "Property Condition: " + val("bungalowCondition"),
+    "Preferred Date: " + val("bungalowDate"),
+    "Address: " + val("bungalowAddress"),
+    "Requirements: " + (val("bungalowDetails") || "Not specified"),
+    "",
+    "Please review the details and share a customised quotation."
+  ].join("\n");
+
+  sendWhatsApp(message);
 });
 </script>
 
